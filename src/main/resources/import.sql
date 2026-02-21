@@ -1,0 +1,2 @@
+INSERT INTO QUARKUSUSER(id, name, age) VALUES ('5a47eebc-8485-4df5-9c88-fd65db991679', 'Alice', 25);
+INSERT INTO QUARKUSUSER(id, name, age) VALUES ('c1d23762-9dd2-44ab-8879-13e9fed04906', 'Bob', 23);
